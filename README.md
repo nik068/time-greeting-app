@@ -1,0 +1,1 @@
+Simple greeting app based on html, css and javascript.
