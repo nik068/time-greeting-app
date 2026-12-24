@@ -69,3 +69,31 @@ button:hover {
     margin-top: 25px;
     color: #764ba2;
 }
+
+body.morning, body.afternoon, body.evening, body.night {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+body.morning {
+    background-image: url("../assets/morning.webp");
+}
+
+body.afternoon {
+    background-image: url("../assets/afternoon.webp");
+}
+
+body.evening {
+    background-image: url("../assets/evening.webp");
+}
+
+body.night {
+    background-image: url("../assets/night.webp");
+}
+
+body.morning .container .inputBox,
+body.afternoon .container .inputBox,
+body.evening .container .inputBox,
+body.night .container .inputBox {
+    display: none;
+}
